@@ -9,7 +9,8 @@ May your journey in Arda's Legends be as epic as the quest to destroy the One Ri
 Do not hesitate to join the server to enjoy the full experience and engage with us and other players.
 
 ---
-[Discord Server](https://discord.gg/jdc8wJkkxX)
+![Ring](https://media.discordapp.net/attachments/1069933973448441928/1070437263999242270/ring_1.png?ex=66ebdda3&is=66ea8c23&hm=98b2979e2cdd834e2cf9188691111487fcb67940178a290d980fdeac72f80591&=&format=webp&quality=lossless)  
+[Discord Server](https://discord.gg/jdc8wJkkxX) 
 
 [Official Website (COMING SOON)](https://github.com/Ardas-Legends-Development-Team/Ardas-Legends-App-Renewed)
 
@@ -17,6 +18,6 @@ Do not hesitate to join the server to enjoy the full experience and engage with 
 
 [Youtube Channel](https://www.youtube.com/@ardaslegends4796)
 
-[![Ring](https://cdn.discordapp.com/attachments/1069933973448441928/1069933976912924712/ardaslegendsbanner.png?ex=66eb5a6a&is=66ea08ea&hm=9e811fa3edc24d82a352028c9e31bedbed159f47edb637726411c6ea81ec7216&)](https://discord.gg/jdc8wJkkxX)  
+![Ring](https://media.discordapp.net/attachments/1069933973448441928/1070437263999242270/ring_1.png?ex=66ebdda3&is=66ea8c23&hm=98b2979e2cdd834e2cf9188691111487fcb67940178a290d980fdeac72f80591&=&format=webp&quality=lossless)  
 
 ---
