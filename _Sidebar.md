@@ -1,4 +1,4 @@
 [Home]()
-# [War System]()
+# [War System](https://github.com/Ardas-Legends-Development-Team/Ardas-Legends-App-Renewed/wiki/The-War-System)
 [Regions]()
-- [Terrain Types]()
+- [Terrain Types](https://github.com/Ardas-Legends-Development-Team/Ardas-Legends-App-Renewed/wiki/Terrain-Types)
