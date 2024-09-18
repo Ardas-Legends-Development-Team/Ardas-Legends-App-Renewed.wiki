@@ -1,0 +1,1 @@
+*Some information what a Roleplay character is and is needed for, maybe an example of a roleplay character*
