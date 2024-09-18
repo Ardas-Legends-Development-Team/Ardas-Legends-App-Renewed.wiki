@@ -1,0 +1,1 @@
+*List of all Lore Characters and who has them*
