@@ -4,4 +4,4 @@
 - [Terrain Types](https://github.com/Ardas-Legends-Development-Team/Ardas-Legends-App-Renewed/wiki/Terrain-Types)
 
 [Characters](https://github.com/Ardas-Legends-Development-Team/Ardas-Legends-App-Renewed/wiki/Roleplay-Character)
-- [Lore Character List]()
+- [Lore Character List](https://github.com/Ardas-Legends-Development-Team/Ardas-Legends-App-Renewed/wiki/Lore-Character-List)
