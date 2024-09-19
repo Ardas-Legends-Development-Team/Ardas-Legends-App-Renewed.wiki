@@ -7,6 +7,7 @@ Welcome to the Ardas-Legends-App-Renewed wiki!
   * [Characters](https://github.com/Ardas-Legends-Development-Team/Ardas-Legends-App-Renewed/wiki/Roleplay-Character)
     * [Lore Characters](https://github.com/Ardas-Legends-Development-Team/Ardas-Legends-App-Renewed/wiki/Lore-Character-List)
 * [Chapter](#emphasis)
+
 ......      
 <a name="headers"/>
 ## Headers
