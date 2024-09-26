@@ -16,10 +16,10 @@ Nazgul Characters are limited to the following factions:
 | --- | --- | --- |
 | Witch King | Mordor/Angmar | spartan_umbra/Linnis33 |
 | Khamul | Mordor/Rhúdel/Dol Guldur | - |
-| Unnamed Nazgul | Nazgul Restriction | /Jonah_Cool |
-| Unnamed Nazgul | Nazgul Restriction | /Gerome_Powell |
-| Unnamed Nazgul | Nazgul Restriction | /Drogozz |
-| Unnamed Nazgul | Nazgul Restriction | /VernonRoche |
+| Unnamed Nazgul | Nazgul Restriction | cerealkiller66/Jonah_Cool |
+| Unnamed Nazgul | Nazgul Restriction | bavariamotorenwerke/Gerome_Powell |
+| Unnamed Nazgul | Nazgul Restriction | phoenix400/Drogozz |
+| Unnamed Nazgul | Nazgul Restriction | vernon__roche/VernonRoche |
 | Unnamed Nazgul | Nazgul Restriction | -/RedBusyRex4 |
-| Unnamed Nazgul | Nazgul Restriction | /DaMoffe |
+| Unnamed Nazgul | Nazgul Restriction | damoffe/DaMoffe |
 | Unnamed Nazgul | Nazgul Restriction | - |
